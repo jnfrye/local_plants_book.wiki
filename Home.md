@@ -1,0 +1,2 @@
+# Welcome
+Welcome to the wiki! For now, this is will act as sort of an informal design document for me to start planning this project out better. I've been kind of winging it so far, but I think I need to take a step back and reorganize the code.
