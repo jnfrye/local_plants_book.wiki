@@ -1,3 +1,5 @@
+Welcome to the wiki! Eventually I want to move this to ReadTheDocs, but for now this is better than nothing.
+
 Here is a rough outline of the various parts of this project:
 
 # Scraping data
