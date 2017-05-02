@@ -17,6 +17,9 @@ Here is a rough outline of the various parts of this project:
 
       #. **Receive raw data**
 
+         Hopefully I can get the coordinates of every observation.
+         We'll see.
+
    #. **Scrub data**
 
       #. **Read raw data**
@@ -29,3 +32,17 @@ Here is a rough outline of the various parts of this project:
 
    Ideally, this would be independent from the "scraping data" part of the project.
    That is, the data analysis code only interacts with the scraping data part of the code by receiving its output.
+
+   #. **Surject binomials in data to accepted binomials**
+
+   #. **Surject genuses in data to accepted families**
+
+   #. **Reduce coordinate data to count of observations**
+
+   #. **Assign "scores" to...**
+
+      #. **...species, based on observation counts**
+
+      #. **...genuses, based on species scores and diversity**
+
+      #. **...families, based on genus scores and diversity**
