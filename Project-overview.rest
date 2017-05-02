@@ -37,9 +37,9 @@ Here is a rough outline of the various parts of this project (each bolded item i
 
       #. **Create binomial surjection**
 
-         #. Extract list of binomials from all datasets
+         #. Extract list of binomials from all data
 
-         #. Query an online list of accepted binomials with mine
+         #. Query a list of accepted binomials
 
          #. Save the surjection
 
@@ -51,9 +51,7 @@ Here is a rough outline of the various parts of this project (each bolded item i
 
    #. Surject genuses in data to accepted families
 
-      #. **Create genus surjection**
-
-      #. **Perform genus surjection**
+      This procedure is similar to the previous surjection.
 
    #. **Reduce coordinate data to count of observations of species**
 
@@ -64,3 +62,5 @@ Here is a rough outline of the various parts of this project (each bolded item i
       #. **...genuses, based on species scores and diversity**
 
       #. **...families, based on genus scores and diversity**
+
+   #. **Select which families, genuses, and species to cover**
