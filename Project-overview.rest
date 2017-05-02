@@ -37,6 +37,16 @@ Here is a rough outline of the various parts of this project (each bolded item i
 
       #. **Create binomial surjection**
 
+         #. Extract list of binomials from all datasets
+
+         #. Query an online list of accepted binomials with mine
+
+         #. Save the surjection
+
+            I am thinking of using a text format of rows like this:
+
+            ``Binomial 1, Binomial 2, Binomial 3 -> Accepted binomial``
+
       #. **Perform binomial surjection**
 
    #. Surject genuses in data to accepted families
