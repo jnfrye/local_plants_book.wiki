@@ -1,0 +1,4 @@
+Here I will keep track of my thoughts on how to layout the plant drawings.
+
+* I want most common plants to receive full page colored pencil drawings, less common plants to receive page or half-page line drawings, and the rest to maybe just get mentions or pictures from wikipedia.
+* When drawing several species from a genus, if the species are very similar, maybe format the drawings similarly (like flower drawing in top left corner, big plant in the middle, etc.)
