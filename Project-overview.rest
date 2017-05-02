@@ -41,9 +41,9 @@ Here is a rough outline of the various parts of this project (each bolded item i
 
          #. Query a list of accepted binomials
 
-            I think [ThePlantList](http://www.theplantlist.org/) has the most up-to-date accepted binomials.
+            I think `ThePlantList <http://www.theplantlist.org/>`_ has the most up-to-date accepted binomials.
             Hopefully they have an API I can use. 
-            There's also [ITIS](https://www.itis.gov/) and [Catalogue of Life](www.catalogueoflife.org/), but they seem to be out of date.
+            There's also `ITIS <https://www.itis.gov/>`_ and `Catalogue of Life <www.catalogueoflife.org/>`_, but they seem to be out of date.
             They might be useful in diagnosing misspellings, though.
 
          #. Save the surjection
