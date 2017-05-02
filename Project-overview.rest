@@ -1,0 +1,31 @@
+Welcome to the wiki! Eventually I want to move this to ReadTheDocs, but for now this is better than nothing.
+
+Here is a rough outline of the various parts of this project:
+
+#. **Scrape data**
+
+   This is probably the messiest part of the project.
+   Each website has its own interface for downloading their data, so each scraping script is different.
+   It can also get really hacky.
+
+   #. **Download data**
+
+      This procedure is the most website-specific.
+      Each website has a different API (sometimes *no* API), so the code is sort of sloppy and inflexible at the moment.
+
+      #. **Communicate with website**
+
+      #. **Receive raw data**
+
+   #. **Scrub data**
+
+      #. **Read raw data**
+
+      #. **Clean up data**
+
+      #. **Save data in a common format for analysis**
+
+#. **Analyze data**
+
+   Ideally, this would be independent from the "scraping data" part of the project.
+   That is, the data analysis code only interacts with the scraping data part of the code by receiving its output.
