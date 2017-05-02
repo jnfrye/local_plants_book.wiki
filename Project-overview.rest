@@ -57,6 +57,8 @@ Here is a rough outline of the various parts of this project (each bolded item i
    #. Surject genuses in data to accepted families
 
       This procedure is similar to the previous surjection.
+      Again, `ThePlantList <http://www.theplantlist.org/1.1/browse/A/-/>`_ has this information.
+      I think the `APG IV <http://www.mobot.org/MOBOT/research/APweb/>`_ website has it, too.
 
    #. **Reduce coordinate data to count of observations of species**
 
