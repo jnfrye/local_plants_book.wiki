@@ -100,8 +100,8 @@ With this outline, here is a possible layout for the project:
 │   │       └── web_interface.py
 │   └── analyze/                    (2)
 │       ├── nomenclature/              (i, ii)
-│       │   ├── build_surjections
-│       │   └── perform_surjections
+│       │   ├── build_surjections/
+│       │   └── perform_surjections/
 │       ├── count/                     (iii)
 │       ├── select/                    (v)
 │       └── score/                     (iv)
