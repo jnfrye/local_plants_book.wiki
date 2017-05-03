@@ -1,8 +1,8 @@
 Welcome to the wiki! Eventually I want to move this to ReadTheDocs, but for now this is better than nothing.
 
-Here is a rough outline of the various parts of this project (each bolded item is something I think should go in its own python script):
+Here is a rough outline of the various parts of this project:
 
-#. Scrape data
+#. **Scrape data**
 
    This is probably the messiest part of the project.
    Each website has its own interface for downloading their data, so each scraping script is different.
@@ -28,14 +28,14 @@ Here is a rough outline of the various parts of this project (each bolded item i
 
       #. Save data in a common format for analysis
 
-#. Analyze data
+#. **Analyze data**
 
    Ideally, this would be independent from the "scraping data" part of the project.
    That is, the data analysis code only interacts with the scraping data part of the code by receiving its output.
 
-   #. Surject binomials in data to accepted binomials
+   #. **Surject binomials in data to accepted binomials**
 
-      #. **Create binomial surjection**
+      #. Create binomial surjection
 
          #. Extract list of binomials from all data
 
@@ -52,9 +52,9 @@ Here is a rough outline of the various parts of this project (each bolded item i
 
             ``Binomial 1, Binomial 2, Binomial 3 -> Accepted binomial``
 
-      #. **Perform binomial surjection**
+      #. Perform binomial surjection
 
-   #. Surject genuses in data to accepted families
+   #. **Surject genuses in data to accepted families**
 
       This procedure is similar to the previous surjection.
       Again, `ThePlantList <http://www.theplantlist.org/1.1/browse/A/-/>`_ has this information.
@@ -64,10 +64,10 @@ Here is a rough outline of the various parts of this project (each bolded item i
 
    #. **Assign "scores" to...**
 
-      #. **...species, based on observation counts**
+      #. ...species, based on observation counts
 
-      #. **...genuses, based on species scores and diversity**
+      #. ...genuses, based on species scores and diversity
 
-      #. **...families, based on genus scores and diversity**
+      #. ...families, based on genus scores and diversity
 
    #. **Select which families, genuses, and species to cover**
