@@ -87,24 +87,24 @@ With this outline, here is a possible layout for the project:
 ```
 .
 ├── code
-│   ├── scrape
-│   │   ├── download
+│   ├── (1) scrape
+│   │   ├── (i) download
 │   │   │   ├── OregonFlora.py
 │   │   │   ├── CalFlora.py
 │   │   │   └── CPNWH.py
-│   │   ├── scrub
+│   │   ├── (ii) scrub
 │   │   │   ├── OregonFlora.py
 │   │   │   ├── CalFlora.py
 │   │   │   └── CPNWH.py
 │   │   └── common
 │   │       └── web_interface.py
-│   └── analyze
-│       ├── nomenclature
+│   └── (2) analyze
+│       ├── (i, ii) nomenclature
 │       │   ├── build_surjections
 │       │   └── perform_surjections
-│       ├── count
-│       ├── select
-│       └── score
+│       ├── (iii) count
+│       ├── (v) select
+│       └── (iv) score
 ├── docs
 └── tests
 ```
