@@ -81,3 +81,30 @@ Here is a rough outline of the various parts of this project:
       #. ... families, based on genus scores and diversity
 
    #. **Select which families, genuses, and species to cover**
+
+With this outline, here is a possible layout for the project:
+
+```
+.
+├── code
+│   ├── scrape
+│   │   ├── download
+│   │   │   ├── OregonFlora.py
+│   │   │   ├── CalFlora.py
+│   │   │   └── CPNWH.py
+│   │   ├── scrub
+│   │   │   ├── OregonFlora.py
+│   │   │   ├── CalFlora.py
+│   │   │   └── CPNWH.py
+│   │   └── common
+│   │       └── web_interface.py
+│   └── analyze
+│       ├── nomenclature
+│       │   ├── build_surjections
+│       │   └── perform_surjections
+│       ├── count
+│       ├── select
+│       └── score
+├── docs
+└── tests
+```
