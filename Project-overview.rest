@@ -85,26 +85,26 @@ Here is a rough outline of the various parts of this project:
 With this outline, here is a possible layout for the project:
 
 ```
-.
-├── code
-│   ├── scrape                      (1)
-│   │   ├── download                   (i)
+./
+├── code/
+│   ├── scrape/                     (1)
+│   │   ├── download/                  (i)
 │   │   │   ├── OregonFlora.py
 │   │   │   ├── CalFlora.py
 │   │   │   └── CPNWH.py
-│   │   ├── scrub                      (ii)
+│   │   ├── scrub/                     (ii)
 │   │   │   ├── OregonFlora.py
 │   │   │   ├── CalFlora.py
 │   │   │   └── CPNWH.py
-│   │   └── common
+│   │   └── common/
 │   │       └── web_interface.py
-│   └── analyze                     (2)
-│       ├── nomenclature               (i, ii)
+│   └── analyze/                    (2)
+│       ├── nomenclature/              (i, ii)
 │       │   ├── build_surjections
 │       │   └── perform_surjections
-│       ├── count                      (iii)
-│       ├── select                     (v)
-│       └── score                      (iv)
-├── docs
-└── tests
+│       ├── count/                     (iii)
+│       ├── select/                    (v)
+│       └── score/                     (iv)
+├── docs/
+└── tests/
 ```
