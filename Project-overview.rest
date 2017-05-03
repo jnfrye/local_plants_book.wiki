@@ -87,17 +87,16 @@ With this outline, here is a possible layout for the project:
 ```
 ./
 ├── code/
-│   ├── scrape/                     (1)
-│   │   ├── download/                  (i)
-│   │   │   ├── OregonFlora.py
-│   │   │   ├── CalFlora.py
-│   │   │   └── CPNWH.py
-│   │   ├── scrub/                     (ii)
-│   │   │   ├── OregonFlora.py
-│   │   │   ├── CalFlora.py
-│   │   │   └── CPNWH.py
-│   │   └── common/
-│   │       └── web_interface.py
+│   ├── scrape/                     (1.i)
+│   │   ├── OregonFlora.py
+│   │   ├── CalFlora.py
+│   │   └── CPNWH.py
+│   ├── scrub/                      (1.ii)
+│   │   ├── OregonFlora.py
+│   │   ├── CalFlora.py
+│   │   └── CPNWH.py
+│   ├── common/
+│   │   └── web_interface.py
 │   ├── analyze/                    (2)
 │   │   ├── count/                     (iii)
 │   │   ├── select/                    (v)
