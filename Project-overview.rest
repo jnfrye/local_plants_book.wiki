@@ -1,3 +1,15 @@
+This project can be neatly divided into two parts: "data scraping" and "data analysis". However, the following items are not placed yet:
+
+* Download phylogeny trees from OpenTree...
+
+   * ... for plant orders
+
+   * ... for plant families
+
+* Generate species range maps
+
+* Summarize species traits
+
 Here is a rough outline of the various parts of this project:
 
 #. **Scrape data**
@@ -62,10 +74,10 @@ Here is a rough outline of the various parts of this project:
 
    #. **Assign "scores" to...**
 
-      #. ...species, based on observation counts
+      #. ... species, based on observation counts
 
-      #. ...genuses, based on species scores and diversity
+      #. ... genuses, based on species scores and diversity
 
-      #. ...families, based on genus scores and diversity
+      #. ... families, based on genus scores and diversity
 
    #. **Select which families, genuses, and species to cover**
