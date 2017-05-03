@@ -98,13 +98,13 @@ With this outline, here is a possible layout for the project:
 │   │   │   └── CPNWH.py
 │   │   └── common/
 │   │       └── web_interface.py
-│   └── analyze/                    (2)
-│       ├── nomenclature/              (i, ii)
-│       │   ├── build_surjections/
-│       │   └── perform_surjections/
-│       ├── count/                     (iii)
-│       ├── select/                    (v)
-│       └── score/                     (iv)
+│   ├── analyze/                    (2)
+│   │   ├── count/                     (iii)
+│   │   ├── select/                    (v)
+│   │   └── score/                     (iv)
+│   └── nomenclature/                  (i, ii)
+│       ├── build_surjections/
+│       └── perform_surjections/
 ├── docs/
 └── tests/
 ```
