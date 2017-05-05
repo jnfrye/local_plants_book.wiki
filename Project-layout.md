@@ -1,4 +1,3 @@
-
 Here is a possible layout for the project (numbers in parentheses refer to the project outline):
 
 ```
@@ -24,3 +23,5 @@ Here is a possible layout for the project (numbers in parentheses refer to the p
 ├── docs/
 └── tests/
 ```
+
+However, I'm starting to think that there should be a separation of *tools* like the scraper scripts, and the *modules* they will import.
