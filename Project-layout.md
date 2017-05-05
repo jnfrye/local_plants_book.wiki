@@ -25,3 +25,21 @@ Here is a possible layout for the project (numbers in parentheses refer to the p
 ```
 
 However, I'm starting to think that there should be a separation of *tools* like the scraper scripts, and the *modules* they will import.
+
+With this in mind, what about organizing it this way?
+
+
+```
+./
+├── core/                 *shared code goes here*
+│   ├── web_interface.py
+│   └── *... other shared code here*
+├── tools/                *this is where scripts go*
+│   ├── scrape.py                    (1.i)
+│   ├── scrub.py                     (1.ii)
+│   ├── analyze.py                   (2.iii-v)
+│   ├── nomenclature.py              (2.i-ii)
+│   └── phylogeny.py
+├── docs/
+└── tests/
+```
