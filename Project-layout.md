@@ -43,3 +43,6 @@ With this in mind, what about organizing it this way?
 ├── docs/
 └── tests/
 ```
+
+Another way I could do it is have the scripts go in a folder and the imported stuff should be in subfolders thereof:
+
