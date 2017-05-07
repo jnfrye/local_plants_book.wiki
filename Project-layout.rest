@@ -28,11 +28,16 @@ However, I'm starting to think that there should be a separation of *tools* like
 
 With this in mind, what about organizing it this way?
 
+NOTE: This seems like the best idea.
+I can have the scripts add the PyFloraBook to the PYTHONPATH using import sys; sys.path.append(...)
 
 ```
 ./
-├── core/                 *shared code goes here*
-│   ├── web_interface.py
+├── PyFloraBook/          *shared code goes here*
+│   ├── __init__.py
+│   ├── web
+│   │   ├── __init__.py
+│   │   └── web_interface.py
 │   └── *... other shared code here*
 ├── tools/                *this is where scripts go*
 │   ├── scrape.py                    (1.i)
@@ -40,6 +45,28 @@ With this in mind, what about organizing it this way?
 │   ├── analyze.py                   (2.iii-v)
 │   ├── nomenclature.py              (2.i-ii)
 │   └── phylogeny.py
+├── docs/
+└── tests/
+```
+
+A slight variant on this seems like a good idea:
+
+```
+./
+├── PyFloraBook/
+│   ├── web/
+│   │   └── web_interface.py
+│   ├── data_manip/
+│   │   ├── csv_manip.py
+│   │   └── dataframes.py
+│   ├── *... other shared code  here*
+│   └── tools/                   *this is where scripts go*
+│       ├── __init__.py          *gotta have this!*
+│       ├── scrape.py                    (1.i)
+│       ├── scrub.py                     (1.ii)
+│       ├── analyze.py                   (2.iii-v)
+│       ├── nomenclature.py              (2.i-ii)
+│       └── phylogeny.py
 ├── docs/
 └── tests/
 ```
