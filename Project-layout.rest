@@ -23,6 +23,7 @@ Here is the layout I ended up going with:
 ├── docs/
 └── tests/
 ```
+
 Other ideas
 ===========
 
